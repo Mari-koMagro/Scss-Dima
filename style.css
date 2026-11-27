@@ -1,0 +1,152 @@
+.categories .category-card {
+  background-color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+.categories .category-card:hover {
+  transform: translateY(-5px);
+}
+
+.categories h2 {
+  color: #172033;
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "inter", sans-serif;
+  color: #172033;
+  background-color: #f5f7fb;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+}
+
+.header {
+  background-color: white;
+  padding: 20px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+.header .container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  justify-content: space-between;
+}
+.header .logo {
+  font-size: 25px;
+  font-weight: 700;
+}
+.header .logo span {
+  color: #2563eb;
+}
+.header .navigation {
+  display: flex;
+  gap: 30px;
+}
+.header .navigation a {
+  color: #64748b;
+  transition: 0.3s;
+}
+.header .navigation a:hover {
+  color: #2563eb;
+}
+.header .cart-button {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 13px 20px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.header .cart-button:hover {
+  opacity: 0.85;
+  transform: translateY(-2px);
+}
+
+.hero {
+  padding: 80px 0;
+}
+.hero .container {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+.hero .hero-content {
+  flex: 1;
+}
+.hero .hero-content .subtitle {
+  color: #2563eb;
+  font-weight: 700;
+}
+.hero .hero-content h1 {
+  font-size: 45px;
+  margin: 20px 0;
+  line-height: 1.2;
+}
+.hero .hero-content p {
+  color: #64748b;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+.hero .hero-content .primary-button {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 13px 20px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.hero .hero-content .primary-button:hover {
+  opacity: 0.85;
+  transform: translateY(-2px);
+}
+.hero .hero-image {
+  flex: 1;
+}
+.hero .hero-image img {
+  width: 100%;
+  height: 350px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 12px;
+}
+
+.categories {
+  padding: 50px 0;
+}
+.categories .category-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+.categories .category-card {
+  padding: 30px;
+  text-align: center;
+}
+.categories .category-card span {
+  font-size: 40px;
+}
+.categories .category-card h3 {
+  margin-top: 15px;
+  font-size: 17px;
+}/*# sourceMappingURL=style.css.map */

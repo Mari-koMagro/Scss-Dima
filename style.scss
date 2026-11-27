@@ -1,0 +1,173 @@
+$primary-color: #2563eb;
+$dark-color: #172033;
+$light-color: #f5f7fb;
+$text-color: #64748b;
+$border-radius: 12px;
+
+@mixin flex-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@mixin container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+@mixin button-style($bg) {
+    background-color: $bg;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 13px 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+
+    &:hover {
+        opacity: 0.85;
+        transform: translateY(-2px);
+    }
+}
+
+%card-style {
+    background-color: white;
+    border-radius: $border-radius;
+    overflow: hidden;
+    transition: 0.3s;
+
+    &:hover {
+        transform: translateY(-5px);
+    }
+}
+
+%section-title {
+    color: $dark-color;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "inter", sans-serif;
+    color: $dark-color;
+    background-color: $light-color;
+}
+
+.container {
+    @include container;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.header {
+    background-color: white;
+    padding: 20px 0;
+    border-bottom: 1px solid #e5e7eb;
+    .container {
+        @include flex-center;
+        justify-content: space-between;
+    }
+    .logo {
+        font-size: 25px;
+        font-weight: 700;
+        span {
+            color: $primary-color;
+        }
+    }
+    .navigation {
+        display: flex;
+        gap: 30px;
+
+        a {
+            color: $text-color;
+            transition: 0.3s;
+            &:hover {
+                color: $primary-color;
+            }
+        }
+    }
+    .cart-button {
+        @include button-style($primary-color);
+    }
+}
+
+.hero {
+    padding: 80px 0;
+
+    .container {
+        display: flex;
+        align-items: center;
+        gap: 50px;
+    }
+
+    .hero-content {
+        flex: 1;
+
+        .subtitle {
+            color: $primary-color;
+            font-weight: 700;
+        }
+        h1 {
+            font-size: 45px;
+            margin: 20px 0;
+            line-height: 1.2;
+        }
+
+        p {
+            color: $text-color;
+            line-height: 1.7;
+            margin-bottom: 30px;
+        }
+        .primary-button {
+            @include button-style($primary-color);
+        }
+    }
+    .hero-image {
+        flex: 1;
+
+        img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: $border-radius;
+        }
+    }
+}
+.categories {
+    padding: 50px 0;
+
+    h2 {
+        @extend %section-title
+    }
+
+    .category-list {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+    }
+
+    .category-card {
+        @extend %card-style;
+        padding: 30px;
+        text-align: center;
+
+        span {
+            font-size: 40px;
+        }
+        h3 {
+            margin-top: 15px;
+            font-size: 17px;
+        }
+    }
+}
